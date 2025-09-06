@@ -1,0 +1,87 @@
+NewsCategorizer Training Report
+==================================================
+
+Model: Logistic Regression
+Accuracy: 1.0000
+F1-Score: 1.0000
+CV Mean Score: 1.0000
+CV Std: 0.0000
+
+Classification Report:
+               precision    recall  f1-score   support
+
+     business       1.00      1.00      1.00        40
+entertainment       1.00      1.00      1.00        40
+     politics       1.00      1.00      1.00        40
+        sport       1.00      1.00      1.00        40
+         tech       1.00      1.00      1.00        40
+
+     accuracy                           1.00       200
+    macro avg       1.00      1.00      1.00       200
+ weighted avg       1.00      1.00      1.00       200
+
+--------------------------------------------------
+
+Model: Random Forest
+Accuracy: 1.0000
+F1-Score: 1.0000
+CV Mean Score: 1.0000
+CV Std: 0.0000
+
+Classification Report:
+               precision    recall  f1-score   support
+
+     business       1.00      1.00      1.00        40
+entertainment       1.00      1.00      1.00        40
+     politics       1.00      1.00      1.00        40
+        sport       1.00      1.00      1.00        40
+         tech       1.00      1.00      1.00        40
+
+     accuracy                           1.00       200
+    macro avg       1.00      1.00      1.00       200
+ weighted avg       1.00      1.00      1.00       200
+
+--------------------------------------------------
+
+Model: Multinomial NB
+Accuracy: 1.0000
+F1-Score: 1.0000
+CV Mean Score: 1.0000
+CV Std: 0.0000
+
+Classification Report:
+               precision    recall  f1-score   support
+
+     business       1.00      1.00      1.00        40
+entertainment       1.00      1.00      1.00        40
+     politics       1.00      1.00      1.00        40
+        sport       1.00      1.00      1.00        40
+         tech       1.00      1.00      1.00        40
+
+     accuracy                           1.00       200
+    macro avg       1.00      1.00      1.00       200
+ weighted avg       1.00      1.00      1.00       200
+
+--------------------------------------------------
+
+Model: SVM
+Accuracy: 1.0000
+F1-Score: 1.0000
+CV Mean Score: 1.0000
+CV Std: 0.0000
+
+Classification Report:
+               precision    recall  f1-score   support
+
+     business       1.00      1.00      1.00        40
+entertainment       1.00      1.00      1.00        40
+     politics       1.00      1.00      1.00        40
+        sport       1.00      1.00      1.00        40
+         tech       1.00      1.00      1.00        40
+
+     accuracy                           1.00       200
+    macro avg       1.00      1.00      1.00       200
+ weighted avg       1.00      1.00      1.00       200
+
+--------------------------------------------------
+
